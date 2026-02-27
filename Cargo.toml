@@ -1,0 +1,10 @@
+[package]
+name = "free-tuple"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+members = ["tuple-index"]
+
+[dependencies]
+tuple-index = {version = "0.2", path = "tuple-index" }
